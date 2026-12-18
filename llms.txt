@@ -1,0 +1,11 @@
+# Evidence-Constrained AI Advice
+
+> Derive permitted recommendation enums from deterministic evidence and validate local model output against the exact evidence digest.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Does not run a model or grant authority. The provided rules and evidence must be independently reviewed.

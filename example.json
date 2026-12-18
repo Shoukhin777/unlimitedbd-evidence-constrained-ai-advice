@@ -1,0 +1,14 @@
+{
+  "evidence": {
+    "errors": 2
+  },
+  "rules": [
+    {
+      "metric": "errors",
+      "minimum": 1,
+      "advice": "inspect"
+    }
+  ],
+  "fallback": "monitor",
+  "proposal": null
+}

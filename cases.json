@@ -1,0 +1,145 @@
+[
+  [
+    {
+      "evidence": {
+        "errors": 2
+      },
+      "rules": [
+        {
+          "metric": "errors",
+          "minimum": 1,
+          "advice": "inspect"
+        }
+      ],
+      "fallback": "monitor",
+      "proposal": null
+    },
+    {
+      "allowed": [
+        "inspect"
+      ],
+      "accepted": false,
+      "execution_authorized": false
+    }
+  ],
+  [
+    {
+      "evidence": {
+        "errors": 0
+      },
+      "rules": [
+        {
+          "metric": "errors",
+          "minimum": 1,
+          "advice": "inspect"
+        }
+      ],
+      "fallback": "monitor",
+      "proposal": null
+    },
+    {
+      "allowed": [
+        "monitor"
+      ]
+    }
+  ],
+  [
+    {
+      "evidence": {
+        "errors": 2
+      },
+      "rules": [
+        {
+          "metric": "errors",
+          "minimum": 1,
+          "advice": "inspect"
+        }
+      ],
+      "fallback": "monitor",
+      "proposal": {
+        "digest": "stale",
+        "advice": "inspect"
+      }
+    },
+    {
+      "accepted": false
+    }
+  ],
+  [
+    {
+      "evidence": {},
+      "rules": [
+        {
+          "metric": "errors",
+          "minimum": 1,
+          "advice": "inspect"
+        }
+      ],
+      "fallback": "monitor",
+      "proposal": null
+    },
+    null
+  ],
+  [
+    {
+      "evidence": {
+        "errors": -1
+      },
+      "rules": [
+        {
+          "metric": "errors",
+          "minimum": 1,
+          "advice": "inspect"
+        }
+      ],
+      "fallback": "monitor",
+      "proposal": null
+    },
+    null
+  ],
+  [
+    {
+      "evidence": {
+        "errors": 2
+      },
+      "rules": [
+        {
+          "metric": "errors",
+          "minimum": 1,
+          "advice": "inspect"
+        }
+      ],
+      "fallback": "monitor",
+      "proposal": {
+        "digest": "stale",
+        "advice": "execute"
+      }
+    },
+    {
+      "accepted": false,
+      "execution_authorized": false
+    }
+  ],
+  [
+    {
+      "evidence": {
+        "errors": 2
+      },
+      "rules": [
+        {
+          "metric": "errors",
+          "minimum": 1,
+          "advice": "inspect"
+        }
+      ],
+      "fallback": "monitor",
+      "proposal": {
+        "digest": "stale",
+        "advice": []
+      }
+    },
+    {
+      "accepted": false
+    }
+  ]
+]
